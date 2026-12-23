@@ -1,0 +1,2 @@
+samples,genes_input,genes_retained,genes_tested,fdr_below_0_05,pathway_direction_tests,pathway_fdr_below_0_05,synthetic
+24,60,60,60,20,8,2,True
